@@ -1,9 +1,29 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <meta charset="UTF-8">
         <title>My PetCat Game!</title>
+        <link rel="stylesheet" href="style.css">
     </head>
     <body>
         <h1>Hello, PetCat!</h1>
+        <div id="cat-stage">
+            <img id="cat-picture" src="assets/cat.png" alt="This is a cat">
+            <p id="cat-label"><strong>Sister Minnie</strong> · British Shorthair</p>
+        </div>
+
+        <div id="mood-meter">
+            <div id="mood-fill"></div>
+        </div>
+
+        <div id="cat-picker">
+            <button class="cat-button">Sister Minnie</button>
+            <button class="cat-button">Luna</button>
+            <button class="cat-button">Uni</button>
+            <button class="cat-button">Uncle Bao</button>
+            <button class="cat-button">Muhammad Snowy III</button>
+        </div>
+
+        <script src="game.js" defer></script>
     </body>
 </html>
